@@ -1,4 +1,4 @@
-/*Write a Kotlin program to */
+/*Write a Kotlin program to implement null safety in kotlin*/
 import java.util.Scanner
 fun main(){
     var s: String? = "GeeksforGeeks"
